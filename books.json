@@ -2207,5 +2207,109 @@
     "revisions": [],
     "editions": [],
     "link": ""
+  },
+  {
+    "id": "0067",
+    "title": "The Hobbit",
+    "authors": [
+      "J. R. R. Tolkien"
+    ],
+    "year": 1937,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Fantasy",
+      "Fiction",
+      "Worldbuilding"
+    ],
+    "description": "Bilbo Baggins joins a quest to reclaim a dwarven kingdom; a precursor to The Lord of the Rings.",
+    "discovery": "From the founder’s personal collection; Matching illustrated cover style to the photographed Lord of the Rings volumes.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Matching illustrated cover style to the photographed Lord of the Rings volumes."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0068",
+    "title": "Stranger in a Strange Land",
+    "authors": [
+      "Robert A. Heinlein"
+    ],
+    "year": 1961,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Science Fiction",
+      "Society"
+    ],
+    "description": "A human raised on Mars encounters Earth society.",
+    "discovery": "From the founder’s personal collection; Cover identifies the original uncut version, first published in 1991.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Cover identifies the original uncut version, first published in 1991."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0069",
+    "title": "The Diplomat",
+    "authors": [
+      "James Aldridge"
+    ],
+    "year": 1949,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Fiction",
+      "Politics",
+      "History"
+    ],
+    "description": "A novel of international diplomacy and geopolitical tensions.",
+    "discovery": "From the founder’s personal collection; Little, Brown and Company; exact printing date unconfirmed.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Little, Brown and Company; exact printing date unconfirmed."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
   }
 ]

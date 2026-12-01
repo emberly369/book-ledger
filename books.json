@@ -594,8 +594,8 @@
     "year": 1954,
     "added": "2026-11-25",
     "kind": "Human",
-    "status": "Prospective",
-    "physicalLibrary": "Unknown",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
     "digitalCopy": "Unknown",
     "topics": [
       "Fiction",
@@ -607,11 +607,13 @@
     "discovery": "Suggested by Emberly for the founding collection.",
     "interest": "A sustained experiment in invented histories, languages, cultures and moral agency. Its treatment of power, friendship, ordinary courage and the passing of an age makes it particularly interesting beyond its influence on fantasy literature.",
     "contributions": "Published as one novel in three volumes in 1954–1955; the year field records first publication.",
-    "attestations": [],
+    "attestations": [
+      "All three constituent volumes shown in founder-provided photograph, November 30, 2026."
+    ],
     "evidence": [],
     "questions": [
-      "Bibliographic details await independent verification; no author interview is recorded.",
-      "Physical ownership and edition are not yet confirmed."
+      "Exact edition and printing date remain unconfirmed.",
+      "No author interview recorded."
     ],
     "revisions": [],
     "link": "",
@@ -636,7 +638,7 @@
       }
     ],
     "description": "Frodo leaves the Shire with the One Ring and joins a fellowship formed to carry it toward Mordor.",
-    "physicalLibrary": "Unknown",
+    "physicalLibrary": "Acquired",
     "digitalCopy": "Unknown",
     "topics": [
       "Fiction",
@@ -647,8 +649,14 @@
     ],
     "discovery": "Catalogued as a constituent volume of The Lord of the Rings.",
     "questions": [
-      "Edition and physical ownership unconfirmed; no author interview recorded."
-    ]
+      "Exact edition and printing date remain unconfirmed.",
+      "No author interview recorded."
+    ],
+    "status": "Physical copy",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026."
+    ],
+    "revisions": []
   },
   {
     "id": "0023",
@@ -667,7 +675,7 @@
       }
     ],
     "description": "The separated fellowship faces war in Rohan while Frodo and Sam continue toward Mordor.",
-    "physicalLibrary": "Unknown",
+    "physicalLibrary": "Acquired",
     "digitalCopy": "Unknown",
     "topics": [
       "Fiction",
@@ -678,8 +686,14 @@
     ],
     "discovery": "Catalogued as a constituent volume of The Lord of the Rings.",
     "questions": [
-      "Edition and physical ownership unconfirmed; no author interview recorded."
-    ]
+      "Exact edition and printing date remain unconfirmed.",
+      "No author interview recorded."
+    ],
+    "status": "Physical copy",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026."
+    ],
+    "revisions": []
   },
   {
     "id": "0024",
@@ -698,7 +712,7 @@
       }
     ],
     "description": "The struggle against Sauron reaches its conclusion as Frodo and Sam approach Mount Doom.",
-    "physicalLibrary": "Unknown",
+    "physicalLibrary": "Acquired",
     "digitalCopy": "Unknown",
     "topics": [
       "Fiction",
@@ -709,8 +723,14 @@
     ],
     "discovery": "Catalogued as a constituent volume of The Lord of the Rings.",
     "questions": [
-      "Edition and physical ownership unconfirmed; no author interview recorded."
-    ]
+      "Exact edition and printing date remain unconfirmed.",
+      "No author interview recorded."
+    ],
+    "status": "Physical copy",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026."
+    ],
+    "revisions": []
   },
   {
     "id": "0025",
@@ -1611,5 +1631,168 @@
     "revisions": [],
     "editions": [],
     "link": ""
+  },
+  {
+    "authors": [
+      "Frank Herbert"
+    ],
+    "added": "2026-11-30",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Science Fiction",
+      "Ecology",
+      "Politics",
+      "Religion"
+    ],
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026.",
+    "interest": "",
+    "contributions": "",
+    "evidence": [],
+    "questions": [
+      "Exact printing date and publisher remain unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": "",
+    "id": "0051",
+    "title": "Dune (first three novels)",
+    "type": "Collection",
+    "year": 1965,
+    "yearEnd": 1976,
+    "description": "The first three novels of Frank Herbert’s Dune series; this grouping does not represent the complete series.",
+    "attestations": [
+      "All three constituent novels shown in founder-provided photograph."
+    ]
+  },
+  {
+    "authors": [
+      "Frank Herbert"
+    ],
+    "added": "2026-11-30",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Science Fiction",
+      "Ecology",
+      "Politics",
+      "Religion"
+    ],
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026.",
+    "interest": "",
+    "contributions": "",
+    "evidence": [],
+    "questions": [
+      "Exact printing date and publisher remain unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": "",
+    "id": "0052",
+    "title": "Dune",
+    "year": 1965,
+    "description": "A science fiction novel about ecology, power and prophecy on Arrakis.",
+    "type": "Volume",
+    "collections": [
+      {
+        "id": "0051",
+        "sequence": 1
+      }
+    ],
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026."
+    ]
+  },
+  {
+    "authors": [
+      "Frank Herbert"
+    ],
+    "added": "2026-11-30",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Science Fiction",
+      "Ecology",
+      "Politics",
+      "Religion"
+    ],
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026.",
+    "interest": "",
+    "contributions": "",
+    "evidence": [],
+    "questions": [
+      "Exact printing date and publisher remain unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": "",
+    "id": "0053",
+    "title": "Dune Messiah",
+    "year": 1969,
+    "description": "A sequel exploring the consequences of Paul Atreides’ rule.",
+    "type": "Volume",
+    "collections": [
+      {
+        "id": "0051",
+        "sequence": 2
+      }
+    ],
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026."
+    ]
+  },
+  {
+    "authors": [
+      "Frank Herbert"
+    ],
+    "added": "2026-11-30",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Science Fiction",
+      "Ecology",
+      "Politics",
+      "Religion"
+    ],
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026.",
+    "interest": "",
+    "contributions": "",
+    "evidence": [],
+    "questions": [
+      "Exact printing date and publisher remain unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": "",
+    "id": "0054",
+    "title": "Children of Dune",
+    "year": 1976,
+    "description": "A novel following the next generation of the Atreides family.",
+    "type": "Volume",
+    "collections": [
+      {
+        "id": "0051",
+        "sequence": 3
+      }
+    ],
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026."
+    ]
   }
 ]

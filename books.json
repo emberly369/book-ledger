@@ -1402,5 +1402,214 @@
     "revisions": [],
     "editions": [],
     "link": ""
+  },
+  {
+    "id": "0045",
+    "title": "The Odyssey",
+    "authors": [
+      "Homer"
+    ],
+    "year": null,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026. Penguin Classics Deluxe Edition; translated by Robert Fagles, introduction and notes by Bernard Knox.",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Poetry",
+      "Mythology",
+      "Classics"
+    ],
+    "description": "Ancient Greek epic, conventionally dated to around the eighth century BCE.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0046",
+    "title": "The Moon Is a Harsh Mistress",
+    "authors": [
+      "Robert A. Heinlein"
+    ],
+    "year": 1966,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026.",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Science Fiction",
+      "Politics",
+      "AI"
+    ],
+    "description": "A lunar colony's revolution with the assistance of a computer.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0047",
+    "title": "The Fourth Turning Is Here",
+    "authors": [
+      "Neil Howe"
+    ],
+    "year": 2023,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026. Subtitle: What the Seasons of History Tell Us about How and When This Crisis Will End.",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "History",
+      "Society"
+    ],
+    "description": "An account of the author's theory of generational cycles.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0048",
+    "title": "Animal Farm",
+    "authors": [
+      "George Orwell"
+    ],
+    "year": 1945,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026. 75th anniversary edition, introduction by Téa Obreht.",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Fiction",
+      "Politics",
+      "Satire"
+    ],
+    "description": "An allegorical novella about revolution and power.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0049",
+    "title": "Age of Invisible Machines",
+    "authors": [
+      "Robb Wilson",
+      "Josh Tyson"
+    ],
+    "year": 2022,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026. Wiley; cover credits Robb Wilson with Josh Tyson.",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "AI",
+      "Automation",
+      "Technology"
+    ],
+    "description": "A practical guide to creating a hyperautomated ecosystem of intelligent digital workers.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0050",
+    "title": "For Whom the Bell Tolls",
+    "authors": [
+      "Ernest Hemingway"
+    ],
+    "year": 1940,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026. The Hemingway Century cover.",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Fiction",
+      "War"
+    ],
+    "description": "A novel set during the Spanish Civil War.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
   }
 ]

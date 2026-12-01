@@ -1794,5 +1794,210 @@
     "attestations": [
       "Physical copy shown in founder-provided photograph, November 30, 2026."
     ]
+  },
+  {
+    "id": "0055",
+    "title": "The Laws",
+    "authors": [
+      "Plato"
+    ],
+    "year": null,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Politics"
+    ],
+    "description": "A late dialogue on legislation and political organization, composed in the fourth century BCE.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026. Penguin Classics.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Penguin Classics."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0056",
+    "title": "Five Dialogues",
+    "authors": [
+      "Plato"
+    ],
+    "year": null,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Ethics"
+    ],
+    "description": "Collection of Euthyphro, Apology, Crito, Meno and Phaedo, composed in the fourth century BCE.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026. Second edition; translated by G. M. A. Grube, revised by John M. Cooper.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Second edition; translated by G. M. A. Grube, revised by John M. Cooper."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0057",
+    "title": "The Republic",
+    "authors": [
+      "Plato"
+    ],
+    "year": null,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Politics",
+      "Ethics"
+    ],
+    "description": "A dialogue on justice and political organization, conventionally dated around 375 BCE.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026. Dover Thrift Editions.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Dover Thrift Editions."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0058",
+    "title": "The Wisdom of Life",
+    "authors": [
+      "Arthur Schopenhauer"
+    ],
+    "year": 1851,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Ethics"
+    ],
+    "description": "An essay on living and well-being, originally part of Parerga and Paralipomena.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0059",
+    "title": "Grounding for the Metaphysics of Morals",
+    "authors": [
+      "Immanuel Kant"
+    ],
+    "year": 1785,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Ethics"
+    ],
+    "description": "A foundational work on moral principles and duty.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026. Translated by James W. Ellington; includes On a Supposed Right to Lie because of Philanthropic Concerns.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Translated by James W. Ellington; includes On a Supposed Right to Lie because of Philanthropic Concerns."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0060",
+    "title": "The Antichrist",
+    "authors": [
+      "Friedrich Nietzsche"
+    ],
+    "year": 1895,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Religion"
+    ],
+    "description": "A critique of Christianity and its moral values.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026. Translated by H. L. Mencken.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Translated by H. L. Mencken."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
   }
 ]

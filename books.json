@@ -1999,5 +1999,213 @@
     "revisions": [],
     "editions": [],
     "link": ""
+  },
+  {
+    "id": "0061",
+    "title": "On Liberty",
+    "authors": [
+      "John Stuart Mill"
+    ],
+    "year": 1859,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Politics"
+    ],
+    "description": "An essay on individual liberty and the limits of social authority.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026. Dover Thrift Editions.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Dover Thrift Editions."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0062",
+    "title": "The Art of War",
+    "authors": [
+      "Sun Tzu"
+    ],
+    "year": null,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "History",
+      "Strategy"
+    ],
+    "description": "An ancient Chinese military treatise; composition date disputed.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026. Cover titled Sun Tzu on the Art of War.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Cover titled Sun Tzu on the Art of War."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0063",
+    "title": "Abundance",
+    "authors": [
+      "Ezra Klein",
+      "Derek Thompson"
+    ],
+    "year": 2025,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Politics",
+      "Economics"
+    ],
+    "description": "A book arguing for expanding the capacity to build and provide goods and services.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0064",
+    "title": "The Treasure of the City of Ladies",
+    "authors": [
+      "Christine de Pizan"
+    ],
+    "year": 1405,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "History",
+      "Philosophy"
+    ],
+    "description": "A medieval work of advice for women across social classes, composed around 1405.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026. Penguin Classics.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Penguin Classics."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0065",
+    "title": "Industrial Society and Its Future",
+    "authors": [
+      "Theodore John Kaczynski"
+    ],
+    "year": 1995,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "History",
+      "Primary sources",
+      "Extremism"
+    ],
+    "description": "A historical manifesto associated with domestic terrorism; catalogued for bibliographic purposes, not endorsement.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026. Cover identifies the work as a manifesto.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Cover identifies the work as a manifesto."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0066",
+    "title": "Social Contract",
+    "authors": [
+      "John Locke",
+      "David Hume",
+      "Jean-Jacques Rousseau"
+    ],
+    "year": null,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Politics"
+    ],
+    "description": "An anthology of writings on social contract theory.",
+    "discovery": "From the founder’s personal collection; photographed November 30, 2026. Introduction by Sir Ernest Barker.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph, November 30, 2026. Introduction by Sir Ernest Barker."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
   }
 ]

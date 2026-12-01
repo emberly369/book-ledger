@@ -1198,5 +1198,209 @@
     "revisions": [],
     "editions": [],
     "link": ""
+  },
+  {
+    "id": "0039",
+    "title": "Beyond Good and Evil",
+    "authors": [
+      "Friedrich Nietzsche"
+    ],
+    "year": 1886,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Ethics"
+    ],
+    "description": "A critique of inherited moral assumptions.",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0040",
+    "title": "On Grief and Reason: Essays",
+    "authors": [
+      "Joseph Brodsky"
+    ],
+    "year": 1995,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Essays",
+      "Literature"
+    ],
+    "description": "Essays on poetry, literature and experience.",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0041",
+    "title": "War and Peace",
+    "authors": [
+      "Leo Tolstoy"
+    ],
+    "year": 1869,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Fiction",
+      "History"
+    ],
+    "description": "A novel of Russian society during the Napoleonic era.",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026. Translated by Richard Pevear and Larissa Volokhonsky.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0042",
+    "title": "Selected Political Writings",
+    "authors": [
+      "Jean-Jacques Rousseau"
+    ],
+    "year": null,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Politics"
+    ],
+    "description": "Includes The Social Contract and discourses on inequality, arts and sciences, and political economy.",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026. Translated by G. D. H. Cole.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0043",
+    "title": "Leviathan",
+    "authors": [
+      "Thomas Hobbes"
+    ],
+    "year": 1651,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Politics"
+    ],
+    "description": "A work on political authority and the commonwealth.",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026. Penguin Classics.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
+  },
+  {
+    "id": "0044",
+    "title": "Utilitarianism",
+    "authors": [
+      "John Stuart Mill"
+    ],
+    "year": 1861,
+    "added": "2026-11-30",
+    "type": "Book",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Philosophy",
+      "Ethics"
+    ],
+    "description": "An account of utilitarian moral philosophy.",
+    "discovery": "From the founder’s personal collection; photographed and shared on November 30, 2026. Second edition, edited by George Sher; includes the 1868 Speech on Capital Punishment.",
+    "interest": "",
+    "contributions": "",
+    "attestations": [
+      "Physical copy shown in founder-provided photograph."
+    ],
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": ""
   }
 ]

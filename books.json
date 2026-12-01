@@ -2311,5 +2311,210 @@
     "revisions": [],
     "editions": [],
     "link": ""
+  },
+  {
+    "authors": [
+      "James Gurney"
+    ],
+    "added": "2026-12-01",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Fantasy",
+      "Illustration",
+      "Worldbuilding",
+      "Ecology"
+    ],
+    "discovery": "From the founder’s personal collection; photographed and shared December 1, 2026.",
+    "interest": "Founder identifies these books collectively as personally influential.",
+    "contributions": "Written and illustrated by James Gurney.",
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": "",
+    "id": "0070",
+    "title": "Dinotopia",
+    "type": "Collection",
+    "year": 1992,
+    "yearEnd": 2007,
+    "description": "Four illustrated Dinotopia books by James Gurney.",
+    "attestations": [
+      "All four volumes shown in founder-provided photograph; founder reports substantial personal influence."
+    ]
+  },
+  {
+    "authors": [
+      "James Gurney"
+    ],
+    "added": "2026-12-01",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Fantasy",
+      "Illustration",
+      "Worldbuilding",
+      "Ecology"
+    ],
+    "discovery": "From the founder’s personal collection; photographed and shared December 1, 2026. 20th anniversary edition.",
+    "interest": "Founder identifies these books collectively as personally influential.",
+    "contributions": "Written and illustrated by James Gurney.",
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": "",
+    "id": "0071",
+    "title": "Dinotopia: A Land Apart from Time",
+    "year": 1992,
+    "description": "An illustrated account of an island civilization shared by humans and dinosaurs.",
+    "type": "Volume",
+    "collections": [
+      {
+        "id": "0070",
+        "sequence": 1
+      }
+    ],
+    "attestations": [
+      "Physical copy shown in founder-provided photograph. Cover states: 20th anniversary edition."
+    ]
+  },
+  {
+    "authors": [
+      "James Gurney"
+    ],
+    "added": "2026-12-01",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Fantasy",
+      "Illustration",
+      "Worldbuilding",
+      "Ecology"
+    ],
+    "discovery": "From the founder’s personal collection; photographed and shared December 1, 2026. 20th anniversary edition.",
+    "interest": "Founder identifies these books collectively as personally influential.",
+    "contributions": "Written and illustrated by James Gurney.",
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": "",
+    "id": "0072",
+    "title": "Dinotopia: The World Beneath",
+    "year": 1995,
+    "description": "An illustrated adventure exploring the subterranean world of Dinotopia.",
+    "type": "Volume",
+    "collections": [
+      {
+        "id": "0070",
+        "sequence": 2
+      }
+    ],
+    "attestations": [
+      "Physical copy shown in founder-provided photograph. Cover states: 20th anniversary edition."
+    ]
+  },
+  {
+    "authors": [
+      "James Gurney"
+    ],
+    "added": "2026-12-01",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Fantasy",
+      "Illustration",
+      "Worldbuilding",
+      "Ecology"
+    ],
+    "discovery": "From the founder’s personal collection; photographed and shared December 1, 2026. 20th anniversary edition.",
+    "interest": "Founder identifies these books collectively as personally influential.",
+    "contributions": "Written and illustrated by James Gurney.",
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": "",
+    "id": "0073",
+    "title": "Dinotopia: First Flight",
+    "year": 1999,
+    "description": "An illustrated adventure set in Dinotopia’s distant past.",
+    "type": "Volume",
+    "collections": [
+      {
+        "id": "0070",
+        "sequence": 3
+      }
+    ],
+    "attestations": [
+      "Physical copy shown in founder-provided photograph. Cover states: 20th anniversary edition."
+    ]
+  },
+  {
+    "authors": [
+      "James Gurney"
+    ],
+    "added": "2026-12-01",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Fantasy",
+      "Illustration",
+      "Worldbuilding",
+      "Ecology"
+    ],
+    "discovery": "From the founder’s personal collection; photographed and shared December 1, 2026. New expanded edition.",
+    "interest": "Founder identifies these books collectively as personally influential.",
+    "contributions": "Written and illustrated by James Gurney.",
+    "evidence": [],
+    "questions": [
+      "Exact printing date remains unconfirmed.",
+      "No author interview recorded."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": "",
+    "id": "0074",
+    "title": "Dinotopia: Journey to Chandara",
+    "year": 2007,
+    "description": "An illustrated journey across Dinotopia to Chandara.",
+    "type": "Volume",
+    "collections": [
+      {
+        "id": "0070",
+        "sequence": 4
+      }
+    ],
+    "attestations": [
+      "Physical copy shown in founder-provided photograph. Cover states: New expanded edition."
+    ]
   }
 ]

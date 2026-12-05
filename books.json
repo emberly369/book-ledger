@@ -2516,5 +2516,42 @@
     "attestations": [
       "Physical copy shown in founder-provided photograph. Cover states: New expanded edition."
     ]
+  },
+  {
+    "authors": [
+      "魏中天 (Wei Zhongtian)"
+    ],
+    "added": "2026-12-04",
+    "kind": "Human",
+    "status": "Physical copy",
+    "physicalLibrary": "Acquired",
+    "physicalAcquiredDate": null,
+    "digitalCopy": "Unknown",
+    "topics": [
+      "Literature",
+      "Memoir",
+      "Philosophy",
+      "History",
+      "Xinjiang"
+    ],
+    "discovery": "Physical copy photographed and shared December 4, 2026.",
+    "interest": "Selected writings; potential future English literary translation.",
+    "contributions": "Written by Wei Zhongtian.",
+    "evidence": [],
+    "questions": [
+      "Publication date and publisher imprint require confirmation from the title or copyright page."
+    ],
+    "revisions": [],
+    "editions": [],
+    "link": "",
+    "id": "0075",
+    "title": "魏中天文选 (Selected Writings of Wei Zhongtian)",
+    "year": null,
+    "description": "A Chinese-language collection of autobiographical recollections, essays on attitudes toward life, travel writing, and historical accounts concerning Xinjiang.",
+    "type": "Book",
+    "collections": [],
+    "attestations": [
+      "Physical copy and table of contents shown in founder-provided photographs."
+    ]
   }
 ]
